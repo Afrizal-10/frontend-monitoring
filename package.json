@@ -9,15 +9,26 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "apexcharts": "^6.4.0",
+    "lucide-react": "^1.25.0",
     "next": "16.2.10",
+    "papaparse": "^5.5.4",
     "react": "19.2.4",
-    "react-dom": "19.2.4"
+    "react-apexcharts": "^2.1.1",
+    "react-dom": "19.2.4",
+    "react-gauge-component": "^2.0.29",
+    "react-icons": "^5.7.0",
+    "recharts": "^3.10.0",
+    "sonner": "^2.0.7",
+    "three": "^0.185.1"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
     "@types/node": "^20",
-    "@types/react": "^19",
+    "@types/papaparse": "^5.5.2",
+    "@types/react": "^19.2.17",
     "@types/react-dom": "^19",
+    "@types/three": "^0.185.1",
     "eslint": "^9",
     "eslint-config-next": "16.2.10",
     "tailwindcss": "^4",
