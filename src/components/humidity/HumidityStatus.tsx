@@ -1,6 +1,6 @@
 interface Props {
   status?: {
-    status: "NORMAL" | "WARNING" | "CRITICAL";
+    status: "Normal" | "Warning" | "Critical";
     color: "green" | "yellow" | "red";
     message: string;
   };

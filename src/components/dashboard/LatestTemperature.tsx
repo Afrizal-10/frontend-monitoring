@@ -19,13 +19,13 @@ interface RackTemperature {
   bottomHumidity: number;
 
   temperatureStatus: {
-    status: "NORMAL" | "WARNING" | "CRITICAL";
+    status: "Normal" | "Warning" | "Critical";
     color: "green" | "yellow" | "red";
     message: string;
   };
 
   humidityStatus: {
-    status: "NORMAL" | "WARNING" | "CRITICAL";
+    status: "Normal" | "Warning" | "Critical";
     color: "green" | "yellow" | "red";
     message: string;
   };
